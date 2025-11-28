@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#00FFCC"  # Neon Turquoise
+backgroundColor = "#0E1117" # Deep Space Dark
+secondaryBackgroundColor = "#262730" # Lighter Space Grey
+textColor = "#FAFAFA"
+font = "sans serif"
+
+[server]
+headless = true
